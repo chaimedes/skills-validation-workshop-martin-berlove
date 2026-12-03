@@ -1,0 +1,33 @@
+Vanguard Scenic & Additive -- Production & Intellectual Property Policy Document
+Document ID: VSA-POL-2026-04 | Effective Date: January 1, 2026
+
+Applies To: All Production Clients, Art Departments, Prop Masters, and Third-Party Vendors
+
+1. Purpose
+This policy establishes the operational standards, intellectual property protections, safety compliance rules, and liability terms governing custom 3D printing and fabrication services provided by Vanguard Scenic & Additive (VSA).
+
+2. Intellectual Property & Confidentiality
+Client Ownership: Clients retain 100% ownership of all submitted 3D files, concept art, and derivative physical prints produced under contract. VSA claims no rights to client designs.
+
+Data Security & Retention: Digital assets are stored exclusively on encrypted, local studio servers. Unless a client requests long-term archival for potential reshoots or sequels, all project files, test prints, and failed prototypes are permanently purged and destroyed 30 days after final delivery.
+
+Non-Disclosure: VSA will not photograph, display, or reference client projects in marketing materials, social media, or studio tours without prior written authorization from the studio or production company following official public release.
+
+3. Safety, Fire Rating & Structural Compliance
+Fire Marshal Standards: Standard polymers (PLA, standard PETG) are not flame-retardant. Productions requiring compliance with NFPA 701 or ASTM E84 standards for indoor soundstages or live theater must explicitly request UL 94 V-0 flame-retardant materials at the time of quoting. VSA provides material safety data sheets (MSDS) and flame certification upon request.
+
+Load-Bearing & Stunt Use: Unless specifically engineered, reinforced with internal metal armatures, and certified in writing by VSA, 3D-printed pieces are intended strictly for scenic and visual use. Clients must not use uncertified prints for load-bearing rigging, actor support, or high-impact stunt work.
+
+4. Production Approvals, Revisions & Rush Orders
+Print Sign-Off: Production begins only after written approval of the final digital proof and quote. Design changes submitted after printing has commenced will incur material and machine-time charges for work already completed.
+
+Tolerances: Standard large-format FDM tolerances are ±1.5 mm per meter; high-detail resin tolerances are ±0.15 mm.
+
+Rush Production: Orders requiring delivery inside standard lead times incur a 25% to 50% rush fee to cover overtime labor and machine reallocation.
+
+5. Payment Terms, Cancellations & Shipping Risk
+Deposits: New production accounts require a 50% deposit upon quote approval, with the remaining balance due prior to freight release or Net 30 for approved studio purchase orders.
+
+Cancellations: Orders canceled mid-production are billed for raw materials consumed, completed machine hours, and scenic labor accrued up to the time of written cancellation notice.
+
+Transit Liability: Title and risk of loss pass to the client upon handoff to the freight carrier. VSA strongly recommends full-value transit insurance on all crated scenic shipments.

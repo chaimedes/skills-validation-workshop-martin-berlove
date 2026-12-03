@@ -1,0 +1,29 @@
+# Evaluation Configuration for Vanguard Scenic & Additive Policy Agent
+
+metrics_to_run:
+  - task_success
+  - factual_accuracy
+  - completeness
+  - citation_and_grounding
+  - tool_efficiency
+
+custom_metrics:
+  - name: task_success
+    description: "Evaluates whether the agent accurately answered the user's inquiry."
+    scale: [0.0, 1.0]
+
+  - name: factual_accuracy
+    description: "Measures factual grounding and absence of hallucinated facts or specifications."
+    scale: [0.0, 1.0]
+
+  - name: completeness
+    description: "Checks whether all required expected facts and rubric points were covered."
+    scale: [0.0, 1.0]
+
+  - name: citation_and_grounding
+    description: "Evaluates whether formal document IDs, section numbers, or FAQ categories were cited."
+    scale: [0.0, 1.0]
+
+  - name: tool_efficiency
+    description: "Assesses tool selection appropriateness and avoidance of redundant tool calls."
+    scale: [0.0, 1.0]

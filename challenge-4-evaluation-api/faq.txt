@@ -1,0 +1,50 @@
+Vanguard Scenic & Additive - Frequently Asked Questions (FAQ)
+
+Custom Large-Format 3D Printing & Fabrication for Film, Television, and Theater
+
+Ordering & File Preparation
+What file formats do you accept for 3D printing?
+
+We accept .STL, .OBJ, .STEP, and .FBX files. For projects requiring structural engineering or internal rigging mounts, .STEP or native CAD files are preferred. All meshes must be watertight (manifold) with normals oriented outward.
+
+Can you work from concept art, sketches, or 2D blueprints?
+
+Yes. Our in-house digital sculpting and CAD team can build print-ready 3D assets from reference photos, orthographics, or physical maquettes. Modeling services are billed separately at our standard studio hourly rate prior to print production.
+
+What is the maximum size you can print?
+
+Our large-format pellet extruders print up to 8 ft × 4 ft × 4 ft as a single seamless piece. For larger architectural set pieces, monuments, or vehicles, we digitally section models with integrated alignment keys, internal steel armature channels, and seam-hiding flanges for rapid on-set assembly.
+
+Materials & Finishing
+What materials are available for set pieces and props?
+
+Recycled PETG & ABS: Durable, impact-resistant polymers ideal for structural set elements, architectural moldings, and scenic walls.
+
+Flame-Retardant Polycarbonate (UL 94 V-0): Required for pieces near pyrotechnics, hot lighting rigs, or indoor venues with strict fire marshal codes.
+
+High-Detail Photopolymer Resin: Used for hero props, intricate greebles, jewelry, and close-up camera assets requiring smooth surfaces.
+
+Flexible TPU: Ideal for stunt-safe props, gaskets, and wearable costume elements.
+
+Do you offer post-processing, painting, and scenic finishing?
+
+We deliver parts at three finish levels:
+
+Raw Print: Support material removed; ready for your scenic department to sand and prime.
+
+Primed & Sanded: Filled, smoothed, and coated in high-build automotive primer.
+
+Camera-Ready Scenic Finish: Full custom paint, metallic plating, weathering, aging, and clear-coat sealing tailored to camera distance and lighting conditions.
+
+Turnaround, Logistics & Confidentiality
+What are your standard lead times?
+
+Standard turnaround is 5–10 business days depending on part volume and finish level. We maintain dedicated rush-capacity machines for active productions and can turn around critical hero props or replacement parts within 24–72 hours (subject to a rush surcharge).
+
+How do you protect unreleased intellectual property and set designs?
+
+All staff sign strict Non-Disclosure Agreements (NDAs). Production files are stored on air-gapped, encrypted local servers, and physical prints are produced in access-controlled bays without photography or external visitors.
+
+Do you ship nationwide and internationally?
+
+Yes. Small props ship via insured courier in custom foam-lined cases. Oversized scenic pieces are crated in ISPM-15 certified wood crates and shipped via dedicated air-ride freight directly to your soundstage or warehouse.

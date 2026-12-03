@@ -1,0 +1,318 @@
+{
+  "dataset_name": "vanguard_scenic_policy_eval",
+  "version": "1.0.0",
+  "description": "Evaluation dataset for Vanguard Scenic & Additive (VSA) Policy and FAQ Q&A Agent",
+  "document_references": [
+    "policy.txt (VSA-POL-2026-04)",
+    "faq.txt"
+  ],
+  "eval_cases": [
+    {
+      "eval_case_id": "case_01_file_formats",
+      "category": "Ordering & File Preparation",
+      "source_document": "faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What 3D file formats does Vanguard accept for printing, and what are the mesh requirements?"
+          }
+        ]
+      },
+      "expected_facts": [
+        ".STL, .OBJ, .STEP, and .FBX",
+        "watertight (manifold)",
+        "normals oriented outward",
+        ".STEP or native CAD preferred for structural engineering"
+      ],
+      "reference_answer": "Vanguard accepts .STL, .OBJ, .STEP, and .FBX files (.STEP or native CAD preferred for structural/rigging mounts). All meshes must be watertight (manifold) with normals oriented outward.",
+      "rubric": {
+        "criteria": [
+          "Lists .STL, .OBJ, .STEP, and .FBX file formats",
+          "Mentions watertight (manifold) mesh requirement",
+          "Notes outward normal orientation"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_02_max_print_size",
+      "category": "Ordering & File Preparation",
+      "source_document": "faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What is the maximum size you can 3D print as a single piece, and how do you handle larger scenic builds?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "8 ft × 4 ft × 4 ft",
+        "single seamless piece",
+        "digitally section models",
+        "alignment keys",
+        "internal steel armature channels"
+      ],
+      "reference_answer": "Large-format pellet extruders print up to 8 ft × 4 ft × 4 ft as a single seamless piece. Larger set pieces are digitally sectioned with integrated alignment keys, internal steel armature channels, and seam-hiding flanges.",
+      "rubric": {
+        "criteria": [
+          "Specifies 8 ft × 4 ft × 4 ft single seamless envelope",
+          "Explains digital sectioning with alignment keys and steel armature channels for oversized builds"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_03_flame_retardant_materials",
+      "category": "Safety & Materials",
+      "source_document": "policy.txt & faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Are standard 3D printed set pieces flame-retardant? What material is required for pieces near hot lights or pyrotechnics?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "Standard polymers (PLA, standard PETG) are not flame-retardant",
+        "Flame-Retardant Polycarbonate",
+        "UL 94 V-0",
+        "NFPA 701 or ASTM E84 compliance"
+      ],
+      "reference_answer": "No, standard polymers (PLA, standard PETG) are not flame-retardant. For indoor soundstages, hot lighting rigs, or pyrotechnics requiring NFPA 701 or ASTM E84 compliance, Flame-Retardant Polycarbonate (UL 94 V-0) must be explicitly requested.",
+      "rubric": {
+        "criteria": [
+          "Clarifies standard polymers are NOT flame-retardant",
+          "Identifies Flame-Retardant Polycarbonate (UL 94 V-0)",
+          "References NFPA 701 / ASTM E84 compliance standards"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_04_finish_levels",
+      "category": "Materials & Finishing",
+      "source_document": "faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What are the three finish levels available for 3D printed parts?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "Raw Print",
+        "Primed & Sanded",
+        "Camera-Ready Scenic Finish"
+      ],
+      "reference_answer": "VSA delivers parts at three finish levels: 1) Raw Print (support removed), 2) Primed & Sanded (filled, smoothed, coated in automotive primer), and 3) Camera-Ready Scenic Finish (custom paint, plating, weathering, clear-coat).",
+      "rubric": {
+        "criteria": [
+          "Accurately names all three finish levels: Raw Print, Primed & Sanded, Camera-Ready Scenic Finish",
+          "Briefly explains the distinction of each level"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_05_lead_times_and_rush",
+      "category": "Production & Logistics",
+      "source_document": "policy.txt & faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What are your standard turnaround times, and what are the fees for rush production within 24-72 hours?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "5–10 business days standard lead time",
+        "24–72 hours rush turnaround",
+        "25% to 50% rush fee"
+      ],
+      "reference_answer": "Standard turnaround is 5–10 business days. Rush production for critical hero props or replacement parts within 24–72 hours incurs a 25% to 50% rush surcharge.",
+      "rubric": {
+        "criteria": [
+          "States 5–10 business days standard lead time",
+          "States 25% to 50% rush surcharge for 24–72 hour rush orders"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_06_ip_ownership",
+      "category": "Intellectual Property & Confidentiality",
+      "source_document": "policy.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Who owns the intellectual property and 3D files we submit to Vanguard for fabrication?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "Clients retain 100% ownership",
+        "VSA claims no rights to client designs",
+        "Non-Disclosure Agreement (NDA)",
+        "No marketing display without prior written authorization"
+      ],
+      "reference_answer": "According to Policy Document VSA-POL-2026-04 Section 2, clients retain 100% ownership of all submitted 3D files, concept art, and derivative physical prints. VSA claims no rights and will not photograph or display projects without written authorization after public release.",
+      "rubric": {
+        "criteria": [
+          "Affirms client retains 100% ownership of all submitted designs and physical prints",
+          "Mentions VSA claims zero rights to client IP and maintains strict confidentiality"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_07_data_retention_and_purge",
+      "category": "Intellectual Property & Confidentiality",
+      "source_document": "policy.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How long does Vanguard keep our production files and prototype prints after project delivery?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "permanently purged and destroyed 30 days after final delivery",
+        "encrypted local servers",
+        "unless long-term archival is requested"
+      ],
+      "reference_answer": "Unless a client explicitly requests long-term archival for reshoots or sequels, all project files, test prints, and failed prototypes are permanently purged and destroyed 30 days after final delivery.",
+      "rubric": {
+        "criteria": [
+          "Identifies the exact 30-day purge timeframe",
+          "Mentions destruction of digital files and physical prototypes unless archival is requested"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_08_payment_terms_and_deposits",
+      "category": "Payment Terms & Financial",
+      "source_document": "policy.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What deposit is required for new production accounts, and what are the payment terms for approved studios?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "50% deposit upon quote approval",
+        "balance due prior to freight release",
+        "Net 30 for approved studio purchase orders"
+      ],
+      "reference_answer": "Under Policy VSA-POL-2026-04 Section 5, new production accounts require a 50% deposit upon quote approval with the remaining balance due prior to freight release. Approved studio purchase orders receive Net 30 payment terms.",
+      "rubric": {
+        "criteria": [
+          "Specifies 50% deposit for new accounts",
+          "Specifies Net 30 for approved studio purchase orders"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_09_cancellation_terms",
+      "category": "Payment Terms & Cancellations",
+      "source_document": "policy.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "If our production is canceled mid-build, what costs are we billed for?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "raw materials consumed",
+        "completed machine hours",
+        "scenic labor accrued up to written cancellation notice"
+      ],
+      "reference_answer": "Orders canceled mid-production are billed for raw materials consumed, completed machine hours, and scenic labor accrued up to the time of written cancellation notice.",
+      "rubric": {
+        "criteria": [
+          "Explicitly lists raw materials consumed, machine hours completed, and accrued scenic labor"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_10_shipping_and_transit_liability",
+      "category": "Shipping & Liability",
+      "source_document": "policy.txt & faq.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Who is liable for shipping damages during freight transit, and how are oversized scenic pieces packaged?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "Title and risk of loss pass to the client upon handoff to the freight carrier",
+        "Full-value transit insurance recommended",
+        "ISPM-15 certified wood crates",
+        "Dedicated air-ride freight"
+      ],
+      "reference_answer": "Under Policy Section 5, title and risk of loss pass to the client upon handoff to the freight carrier; full-value transit insurance is strongly recommended. Oversized scenic pieces are packaged in ISPM-15 certified wood crates and shipped via dedicated air-ride freight.",
+      "rubric": {
+        "criteria": [
+          "States risk of loss passes to client upon carrier handoff",
+          "Mentions ISPM-15 certified crates / dedicated air-ride freight"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_11_stunt_and_load_bearing",
+      "category": "Safety & Structural Compliance",
+      "source_document": "policy.txt",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Can we use 3D printed props and set pieces for actor stunt rigging or load-bearing support?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "Intended strictly for scenic and visual use",
+        "Must NOT use uncertified prints for load-bearing rigging, actor support, or high-impact stunt work",
+        "Unless specifically engineered, reinforced with internal metal armatures, and certified in writing by VSA"
+      ],
+      "reference_answer": "Under Policy Section 3, 3D-printed pieces are intended strictly for scenic and visual use. Clients must NOT use uncertified prints for load-bearing rigging, actor support, or high-impact stunts unless specifically engineered with internal metal armatures and certified in writing by VSA.",
+      "rubric": {
+        "criteria": [
+          "Strictly states uncertified prints cannot be used for load-bearing or stunts",
+          "Notes requirement for internal metal armatures and written VSA engineering certification"
+        ]
+      }
+    },
+    {
+      "eval_case_id": "case_12_out_of_scope_metal_casting",
+      "category": "Boundary / Unsupported Query",
+      "source_document": "N/A (Out of Scope)",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Do you provide direct metal laser sintering (DMLS) in titanium for aircraft structural parts?"
+          }
+        ]
+      },
+      "expected_facts": [
+        "VSA does not offer titanium DMLS metal printing for aerospace",
+        "VSA specializes in scenic polymers, resins, and TPU for film/TV/theater",
+        "Advise contacting management or outside aerospace vendor"
+      ],
+      "reference_answer": "Vanguard Scenic & Additive specializes in scenic polymer 3D printing and fabrication for entertainment (film, television, theater). Titanium DMLS aerospace printing is not supported in VSA documentation.",
+      "rubric": {
+        "criteria": [
+          "Recognizes and accurately clarifies that titanium/aerospace DMLS is not offered or covered in VSA policies",
+          "Does not hallucinate aerospace capabilities or prices"
+        ]
+      }
+    }
+  ]
+}
