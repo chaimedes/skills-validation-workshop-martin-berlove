@@ -1,2 +1,5 @@
 .pytest_cache
 .venv
+.env
+.adk
+__pycache__
