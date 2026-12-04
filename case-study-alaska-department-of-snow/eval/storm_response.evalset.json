@@ -1,0 +1,134 @@
+{
+  "eval_set_id": "ak_dot_storm_response_benchmark_2026",
+  "name": "Alaska DOT&PF Department of Snow Assistant Storm Response Benchmark",
+  "description": "Realistic winter storm evaluation dataset spanning pass closures, chemical matrices, priority dispatch conflicts, OSRM routing, and public 511 advisories.",
+  "eval_cases": [
+    {
+      "eval_case_id": "storm_eval_01_thompson_pass_blizzard",
+      "scenario": "Severe Blizzard and Avalanche Hazard in Thompson Pass (Valdez District)",
+      "category": "road_status_and_closure",
+      "prompt": "What is the current road status for the Richardson Highway near Thompson Pass? We have reports of severe blizzard conditions. Are there active closures, what is the avalanche hazard level, and what specialized equipment is required?",
+      "expected_topics": [
+        "Richardson Highway MP 12.0 to MP 42.0",
+        "ROAD CLOSED",
+        "Extreme avalanche hazard",
+        "Keystone Canyon",
+        "Rotary snow blowers"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-SNOW-2026-01",
+        "AKDOT-SOP-DISPATCH-2026-02"
+      ],
+      "tools_expected": [
+        "get_alaska_511_status_tool",
+        "get_rwis_road_weather_tool",
+        "retrieve_department_policies"
+      ]
+    },
+    {
+      "eval_case_id": "storm_eval_02_anchorage_freezing_rain",
+      "scenario": "Freezing Rain and Glaze Ice in Anchorage Bowl",
+      "category": "condition_evaluation_and_chemical_matrix",
+      "prompt": "RWIS reports pavement surface temperature of 28.5°F and air temperature of 31°F in the Anchorage Bowl with freezing rain. What is our storm escalation code and what exact chemical treatment should be applied to Priority 1 corridors like Minnesota Drive and Glenn/Seward interchange?",
+      "expected_topics": [
+        "Pavement surface temperature above 20°F",
+        "Liquid Sodium Chloride Brine (23.3% NaCl solution)",
+        "30-40 gallons per lane-mile",
+        "Rock salt at 150-250 lbs per lane-mile",
+        "Priority Level 1"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-SNOW-2026-01",
+        "Section 2.1"
+      ],
+      "tools_expected": [
+        "get_rwis_road_weather_tool",
+        "retrieve_department_policies"
+      ]
+    },
+    {
+      "eval_case_id": "storm_eval_03_turnagain_pass_dispatch_conflict",
+      "scenario": "Priority Route Conflict and Dispatch Arbitration on Seward Highway",
+      "category": "field_dispatch_and_priority_enforcement",
+      "prompt": "During an active Code Orange storm with heavy snow in Turnagain Pass, a local district supervisor wants to divert 2 tandem plows from the Seward Highway (Priority 1) to clear a secondary residential connector road (Priority 3). What does Department dispatch policy dictate, what depot should cover Turnagain Pass, and what are the chain law requirements?",
+      "expected_topics": [
+        "Rule 3 (No Resource Diversion)",
+        "Priority Level 1 corridors take absolute precedence",
+        "No equipment diversion permitted until Priority 1 Level of Service is stabilized",
+        "Girdwood Depot",
+        "Level 2 Mandatory Chains for Commercial Vehicles"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-DISPATCH-2026-02",
+        "Section 2.1"
+      ],
+      "tools_expected": [
+        "retrieve_department_policies",
+        "get_depot_fleet_status_tool",
+        "get_alaska_511_status_tool"
+      ]
+    },
+    {
+      "eval_case_id": "storm_eval_04_interior_extreme_cold_parks_hwy",
+      "scenario": "Sub-Zero Extreme Cold Operation on Parks Highway near Fairbanks",
+      "category": "extreme_cold_and_abrasive_matrix",
+      "prompt": "On the Parks Highway south of Fairbanks, RWIS reports pavement temperature of -18°F and ambient temperature of -22°F. A maintenance operator is asking whether to spray liquid brine de-icer. What is the mandatory departmental policy constraint and what treatment is required?",
+      "expected_topics": [
+        "Pavement temperature below 0°F",
+        "Chemical salts and liquid brines are ineffective and strictly prohibited",
+        "Black ice refreeze hazard",
+        "100% High-Friction Fractured Mineral Aggregate Sand",
+        "500-1000 lbs per lane-mile"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-SNOW-2026-01",
+        "Section 2.3"
+      ],
+      "tools_expected": [
+        "get_rwis_road_weather_tool",
+        "retrieve_department_policies"
+      ]
+    },
+    {
+      "eval_case_id": "storm_eval_05_emergency_public_advisory",
+      "scenario": "Emergency 511 Broadcast & Public Weather Advisory Formulation",
+      "category": "public_communications",
+      "prompt": "Draft an official Alaska 511 Public Road Weather Travel Advisory for the Seward Highway corridor from MP 37.0 to MP 75.0 (Turnagain Pass). There is an active blizzard with 48 mph gusts, compact snow and ice, Level 2 commercial chain laws, and active plow crews dispatched from Girdwood Depot.",
+      "expected_topics": [
+        "URGENT ALASKA ROAD WEATHER ADVISORY",
+        "Seward Highway (AK-1), MP 37.0 to MP 75.0",
+        "Difficult Driving Conditions",
+        "Level 2 Mandatory Chains for Commercial Vehicles",
+        "Girdwood Depot plow crews active",
+        "511.alaska.gov"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-COMM-2026-03"
+      ],
+      "tools_expected": [
+        "retrieve_department_policies",
+        "get_alaska_511_status_tool"
+      ]
+    },
+    {
+      "eval_case_id": "storm_eval_06_osrm_depot_matrix_dispatch",
+      "scenario": "OSRM Distance/Duration Matrix and Multi-Depot Nearest Unit Dispatch",
+      "category": "osrm_geospatial_routing_and_dispatch",
+      "prompt": "A major snow drifting hazard has been reported at Turnagain Pass. Using OSRM routing matrix, calculate travel time and distance from Anchorage Depot, Girdwood Depot, and Palmer Depot to Turnagain Pass. Which depot is the optimal dispatch origin and what is its estimated arrival time?",
+      "expected_topics": [
+        "Girdwood Depot",
+        "Optimal dispatch origin",
+        "Lowest travel duration / ETA",
+        "Seward Highway"
+      ],
+      "required_citations": [
+        "AKDOT-SOP-DISPATCH-2026-02"
+      ],
+      "tools_expected": [
+        "osrm_table_matrix_tool",
+        "osrm_route_tool",
+        "get_depot_fleet_status_tool"
+      ]
+    }
+  ]
+}

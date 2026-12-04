@@ -1,0 +1,33 @@
+{
+  "name": "Alaska Department of Snow Assistant",
+  "description": "Centralized winter maintenance, snow plow fleet dispatch, road status, and storm incident coordination assistant for the Alaska Department of Transportation & Public Facilities (AK DOT&PF).",
+  "version": "1.0.0",
+  "publisher": "State of Alaska DOT&PF / Gemini Enterprise",
+  "protocol_version": "a2a-v1",
+  "capabilities": [
+    "field_dispatch_coordination",
+    "highway_road_status_and_closures",
+    "storm_condition_and_chemical_evaluation",
+    "osrm_geospatial_routing",
+    "public_511_advisory_broadcast",
+    "live_search_grounding"
+  ],
+  "subagents": [
+    "field_dispatch_agent",
+    "road_status_agent",
+    "condition_status_evaluation_agent",
+    "live_search_agent"
+  ],
+  "tools": [
+    "retrieve_department_policies",
+    "osrm_route_tool",
+    "osrm_table_matrix_tool",
+    "osrm_nearest_node_tool",
+    "osrm_plow_trip_tool",
+    "get_rwis_road_weather_tool",
+    "get_alaska_511_status_tool",
+    "get_depot_fleet_status_tool",
+    "google_search"
+  ],
+  "default_model": "gemini-2.5-flash"
+}

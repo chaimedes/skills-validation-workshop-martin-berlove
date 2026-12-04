@@ -1,0 +1,21 @@
+[project]
+name = "case-study-alaska-department-of-snow"
+version = "1.0.0"
+description = "Alaska Department of Snow Assistant ADK Agent"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk[gcp]>=2.15.0",
+    "google-cloud-agentplatform",
+    "google-cloud-aiplatform",
+    "google-genai>=2.34.0",
+    "mcp>=2.3.0",
+    "pydantic>=2.14.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

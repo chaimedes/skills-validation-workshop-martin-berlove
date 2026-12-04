@@ -1,0 +1,61 @@
+ALASKA DEPARTMENT OF TRANSPORTATION & PUBLIC FACILITIES (AK DOT&PF)
+STATEWIDE WINTER MAINTENANCE POLICY & LEVEL OF SERVICE (LOS) GUIDELINES
+Document ID: AKDOT-SOP-SNOW-2026-01
+Effective Date: October 1, 2026
+Classification: Official Departmental Operating Procedure
+
+SECTION 1: ROUTE PRIORITY CLASSIFICATIONS & LEVEL OF SERVICE (LOS)
+The Department classifies all Alaska state-maintained highways and arterial corridors into four distinct priority levels to govern plow coverage, de-icing application, and operational response times during winter weather events:
+
+1.1 Priority Level 1 - High-Volume Expressways & Interstate Corridors
+- Corridors Covered: Seward Highway (AK-1, Anchorage to Seward), Glenn Highway (AK-1, Anchorage to Palmer/Glennallen), Parks Highway (AK-3, Wasilla to Fairbanks), Richardson Highway (AK-4, Valdez to Fairbanks), Minnesota Drive Expressway, International Airport Road, Egan Drive (Juneau).
+- Operational Standard: 24-hour continuous maintenance cycle during active storm events.
+- Level of Service Objective: Maintain passable roadway surface with minimum one cleared driving lane per direction at all times. Snow accumulation on driving lanes must not exceed 2 inches before plowing occurs.
+- Target Clearance: Bare pavement or compacted snow with aggregate friction restored within 4 to 8 hours following storm cessation.
+
+1.2 Priority Level 2 - Major Urban Arterials & Commuter Connectors
+- Corridors Covered: Old Seward Highway, Palmer-Wasilla Highway, Knik-Goose Bay Road, Kenai Spur Highway, Steese Highway (urban segments), Badger Road, Chena Hot Springs Road.
+- Operational Standard: 18-hour daily coverage (04:00 to 22:00) during storms, expanded to 24-hour coverage during declared severe weather emergencies.
+- Level of Service Objective: Maximum allowable snow accumulation of 4 inches before plowing.
+- Target Clearance: Roadway cleared and treated within 12 to 18 hours after storm cessation.
+
+1.3 Priority Level 3 - Secondary Rural Corridors & Local Connectors
+- Corridors Covered: Sterling Highway rural spurs, Hatcher Pass Road (lower road), Tok Cutoff, Haines Highway, secondary residential state-maintained collectors.
+- Operational Standard: 12-hour daytime coverage (06:00 to 18:00) after Priority 1 and 2 corridors meet acceptable Level of Service standards.
+- Level of Service Objective: Maintain passable condition for four-wheel-drive / chained vehicles. Maximum allowable accumulation of 6 to 8 inches before initial pass.
+- Target Clearance: Cleared within 24 to 36 hours post-storm.
+
+1.4 Priority Level 4 - Seasonal Mountain Passes & Remote Mining Routes
+- Corridors Covered: Denali Highway (Paxson to Cantwell), Taylor Highway (Tetlin Jct to Eagle), Hatcher Pass summit (MP 17 to MP 34).
+- Operational Standard: Closed during winter months or maintained only upon special authorization and daylight conditions with specialized rotary equipment.
+
+---
+
+SECTION 2: CHEMICAL & ABRASIVE TREATMENT MATRIX BY PAVEMENT TEMPERATURE
+Treatment agents must be selected strictly according to pavement surface temperatures measured by Road Weather Information System (RWIS) embedded sensors, NOT ambient air temperature.
+
+2.1 Pavement Temperature Above 20°F (-6.7°C):
+- Primary Agent: Liquid Sodium Chloride Brine (23.3% NaCl solution) applied as anti-icing pre-treatment at 30-40 gallons per lane-mile, or direct rock salt application at 150-250 lbs per lane-mile.
+- Action: Direct chemical melting; creates barrier preventing snow/ice bonding to asphalt.
+
+2.2 Pavement Temperature Between 0°F and 20°F (-17.8°C to -6.7°C):
+- Primary Agent: Pre-wetted Salt with Liquid Magnesium Chloride (MgCl2) or Calcium Chloride (CaCl2) inhibitor at 200-350 lbs per lane-mile, combined with 20% aggregate sand mix.
+- Action: Accelerated melting action under freezing conditions; pre-wetting prevents bounce and scatter.
+
+2.3 Pavement Temperature Below 0°F (-17.8°C) OR Active High Winds (>25 mph):
+- MANDATORY POLICY CONSTRAINT: Chemical salts and liquid brines become chemically ineffective below 0°F and cause rapid refreezing (black ice formation).
+- Primary Agent: High-Friction Fractured Mineral Aggregate Sand (100% dry mineral grit, 3/8" minus with <3% fines) applied at 500-1000 lbs per lane-mile.
+- Action: Friction and traction enhancement only. No chemical melting agents allowed.
+
+---
+
+SECTION 3: PASS CLOSURE, AVALANCHE CONTROL & CHAIN LAW PROTOCOLS
+
+3.1 Mountain Pass Avalanche Mitigation (Thompson Pass, Turnagain Pass, Atigun Pass):
+- When Chugach National Forest Avalanche Center or AK DOT&PF Avalanche Specialists declare Hazard Level: HIGH or EXTREME, immediate road closure is mandatory.
+- Closure Procedure: Deploy dynamic message signs (DMS), notify Alaska State Troopers (AST), dispatch gate closure crews at key mileposts (e.g., Seward Hwy MP 37 Turnagain Pass, Richardson Hwy MP 12 Keystone Canyon/Thompson Pass).
+- Recovery: Rotary snow blowers (Kodiak/Schmidt 3000 HP units) operate only after avalanche control artillery/Gazex blasting missions confirm slope stability.
+
+3.2 Commercial Vehicle Chain Laws:
+- Level 1 Chain Advisory: Recommended for all commercial motor vehicles exceeding 10,000 lbs GVWR on grades exceeding 6%.
+- Level 2 Mandatory Chain Law: Required on drive axles for all commercial vehicles on Seward Highway (MP 25 to 65), Parks Highway (MP 130 to 220), and Richardson Highway (MP 12 to 85). Violations enforced by AST Commercial Vehicle Enforcement.

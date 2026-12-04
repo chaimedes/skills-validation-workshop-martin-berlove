@@ -1,0 +1,21 @@
+name: "case-study-alaska-department-of-snow"
+acli_version: "1.9.0"
+agent_directory: "app"
+region: "us-central1"
+base_template: "python"
+generated_at: "2026-12-04T13:45:00Z"
+language: "python"
+framework: "google-adk"
+create_params:
+  root_agent_name: "department_of_snow_assistant"
+  app_name: "department_of_snow_assistant"
+  deployment_target: "agent_runtime"
+  session_type: "none"
+  cicd_runner: "none"
+  is_a2a: true
+  agent_gateway: false
+  agent_guidance_filename: "GEMINI.md"
+  agent_runtime:
+    identity_default: "service_account"
+  cloud_run:
+    identity_default: "service_account"

@@ -4,6 +4,15 @@ An academic, analytical history discussion agent built with Google's **Agent Dev
 
 ---
 
+## 📸 Demonstration in Operation (Gemini Enterprise)
+
+| Eastern Imperial Analysis | Historiographical Evaluation |
+| :---: | :---: |
+| ![Gemini Enterprise Eastern Emperors Analysis](./screen1.png) | ![Gemini Enterprise Justinian I Historiography](./screen2.png) |
+| *Deployed agent in Gemini Enterprise evaluating Eastern imperial dynasties* | *Academic synthesis and follow-up analysis in Gemini Enterprise UI* |
+
+---
+
 ## 🏛️ Architecture Overview
 
 ```mermaid

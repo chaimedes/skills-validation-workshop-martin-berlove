@@ -1,0 +1,50 @@
+ALASKA DEPARTMENT OF TRANSPORTATION & PUBLIC FACILITIES (AK DOT&PF)
+STATEWIDE FLEET DISPATCH & STORM INCIDENT STANDARD OPERATING PROCEDURES (SOP)
+Document ID: AKDOT-SOP-DISPATCH-2026-02
+Effective Date: October 1, 2026
+Classification: Official Departmental Operating Procedure
+
+SECTION 1: STORM ESCALATION LEVEL DEFINITIONS & DISPATCH MATRICES
+Operations Centers throughout Alaska (Central Region: Anchorage/Mat-Su/Kenai; Northern Region: Fairbanks/Interior/Dalton; Southcoast Region: Juneau/Ketchikan) must operate under one of four designated Storm Escalation Codes:
+
+1.1 Code Green (Routine Winter Operations):
+- Conditions: Precipitation < 0.25 inches/hour, winds < 15 mph, visibility > 1 mile, all primary corridors clear.
+- Staffing & Dispatch: Normal 8-hour shift coverage. Single-operator plow runs on standard preventative circuits. 20% active fleet deployment.
+
+1.2 Code Yellow (Winter Weather Watch & Moderate Storm):
+- Conditions: Predicted snowfall 2-6 inches within 12 hours, wind gusts 15-25 mph, pavement friction index between 0.35 and 0.50.
+- Staffing & Dispatch: Pre-deployment of liquid anti-icing tankers 2 hours prior to storm onset. Shift extension to 10-hour overlapping shifts. 50% fleet deployment prioritizing Priority 1 corridors.
+
+1.3 Code Orange (Winter Storm Warning & Heavy Snow Accumulation):
+- Conditions: Snowfall rate exceeding 1 inch/hour, sustained winds 25-40 mph, blizzard conditions, drifting snow, pavement friction index < 0.30.
+- Staffing & Dispatch: Mandatory 12-hour continuous rotating shifts (Alpha and Bravo crews). 100% active fleet mobilized. All available tandem-axle plow trucks with wing blades, motor graders, and tow-plows assigned to Priority 1 and Priority 2 routes. Secondary routes held in reserve.
+
+1.4 Code Red (Severe Blizzard, Pass Closure & Emergency Incident):
+- Conditions: Zero visibility (whiteout), wind gusts > 40 mph, avalanche danger extreme, multiple vehicular spinouts blocking primary arterials, structural roadway hazards.
+- Staffing & Dispatch: Emergency Command Center activated. Deployment of heavy rotary snow blowers (1000+ tons/hr capacity), heavy wreckers, and unified command with Alaska State Troopers and National Guard. Mandatory corridor shutdowns where safety cannot be guaranteed.
+
+---
+
+SECTION 2: FLEET ASSET ALLOCATION & PRIORITY CONFLICT RESOLUTION RULES
+
+2.1 Resource Allocation Hierarchy:
+- When available fleet assets (plows, graders, sanders, rotary blowers) are insufficient to cover simultaneous requests across multiple routes, dispatchers MUST enforce the following strict priority rules:
+  Rule 1 (Expressway Primacy): Priority Level 1 corridors (Seward, Glenn, Parks, Richardson Highways) take absolute operational precedence over Priority 2 and 3 routes.
+  Rule 2 (Interstate Lifeline Protection): Medical emergency corridors, airport connector arteries (International Airport Rd, Minnesota Dr), and military base access corridors (JBER / Fort Wainwright) maintain equal priority with Priority 1 highways.
+  Rule 3 (No Resource Diversion): No equipment or operators may be diverted from an active Priority 1 corridor to a Priority 3 or 4 route during Code Yellow, Orange, or Red events until Level of Service (LOS) on the Priority 1 corridor is fully stabilized.
+
+2.2 Regional Maintenance Depots & Response Districts:
+- Central Region Maintenance Depots:
+  - Anchorage Main Depot: Coordinates Anchorage Bowl, Glenn Hwy (MP 0 to MP 18), Seward Hwy (MP 115 to MP 127).
+  - Palmer Depot: Coordinates Palmer/Wasilla, Glenn Hwy (MP 18 to MP 66), Knik-Goose Bay Rd.
+  - Girdwood Depot: Coordinates Seward Hwy (MP 75 to MP 115), Turnagain Pass approaches, Alyeska Access.
+  - Soldotna/Kenai Depot: Coordinates Sterling Hwy (MP 37 to MP 179), Kenai Spur Hwy.
+  - Valdez Depot (Thompson Pass Station): Coordinates Richardson Hwy (MP 12 to MP 85), Keystone Canyon, Thompson Pass.
+- Northern Region Maintenance Depots:
+  - Fairbanks Peger Depot: Coordinates Fairbanks Urban, Parks Hwy (MP 305 to MP 362), Steese Hwy, Richardson Hwy (MP 340 to MP 362).
+  - Cantwell Depot: Coordinates Parks Hwy (MP 180 to MP 250), Denali Park entrance.
+
+2.3 Equipment Operating Guidelines:
+- Tandem-Axle Plow with Reversible Front Blade & Right Wing Blade: Optimal for high-speed snow clearance (25-35 mph) on multi-lane expressways.
+- Motor Grader with Serrated Cutting Edge: Essential for clearing compacted ice pack and washboard ruts when temperatures fall below 10°F.
+- Industrial Rotary Snow Blower (Dual Engine): Mandatory for snowbanks exceeding 4 feet in height, high-altitude pass cut-throughs, and avalanche debris removal.

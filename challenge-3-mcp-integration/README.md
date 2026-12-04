@@ -6,6 +6,14 @@ The system interacts with users to gather their date of birth, delegates calcula
 
 ---
 
+## 📸 Demonstration in Operation
+
+### Multi-Agent MCP Consultation (ADK Web UI)
+![Astrology and Tarot MCP Multi-Agent System](./screen1.png)
+*Coordinator delegating to local Astrology MCP server and remote Tarot Birth Card MCP server to synthesize full cosmic reading.*
+
+---
+
 ## 🌟 Key Features
 
 1. **Custom Astrology MCP Server**:

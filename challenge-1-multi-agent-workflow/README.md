@@ -4,6 +4,15 @@ A modular, multi-agent weather prediction system built using Google's **Agent De
 
 ---
 
+## 📸 Demonstration in Operation
+
+| Multi-Agent Workflow Execution | HITL Review & Re-Evaluation Loop |
+| :---: | :---: |
+| ![Multi-Agent Workflow Execution](./screen1.png) | ![HITL Review and Refinement](./screen2.png) |
+| *Coordinator invokes researcher, validator, and refiner subagents* | *User rejection triggers feedback capture and pipeline re-evaluation* |
+
+---
+
 ## 🌟 Key Features
 
 1. **Subagent Task Division**:

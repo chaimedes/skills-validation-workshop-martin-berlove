@@ -1,0 +1,33 @@
+ALASKA DEPARTMENT OF TRANSPORTATION & PUBLIC FACILITIES (AK DOT&PF)
+STATEWIDE PUBLIC COMMUNICATIONS & EMERGENCY WEATHER ADVISORY GUIDELINES
+Document ID: AKDOT-SOP-COMM-2026-03
+Effective Date: October 1, 2026
+Classification: Official Departmental Operating Procedure
+
+SECTION 1: MANDATORY PUBLIC ADVISORY CRITERIA & BROADCAST TIMING
+
+1.1 Alaska 511 System Broadcast Triggers:
+The Public Information Officer (PIO) and Automated Dispatch Assistants must publish updated road advisories to Alaska 511 within 15 minutes of any of the following operational events:
+- Mandatory chain law activation or deactivation on any state mountain pass.
+- Full or partial highway closure due to avalanche mitigation, whiteout conditions, severe collisions, or ice storms.
+- Reduction of driving conditions from "Fair" to "Difficult" or "Very Difficult" on any Priority 1 or 2 corridor.
+- Wind gusts exceeding 45 mph across high-exposure bridges or passes (e.g., Knik River Bridge, Turnagain Arm, Thompson Pass).
+
+1.2 Travel Advisory Classification Levels:
+- Winter Weather Travel Advisory (Green/Yellow): Normal winter driving conditions with isolated slick spots. Drivers advised to reduce speed by 10-15 mph and carry emergency survival kits.
+- Severe Storm Travel Warning (Orange): Difficult driving conditions. Snow accumulation, blowing snow, limited visibility (< 1/4 mile). Non-essential travel discouraged. Commercial vehicles must have chains ready.
+- Emergency Highway Closure & Shelter-in-Place Order (Red): Road impassable or closed due to avalanche / zero-visibility blizzard. Travel strictly prohibited. State Troopers enforce gate closures. Violators subject to citation and search-and-rescue cost recovery.
+
+---
+
+SECTION 2: PUBLIC ADVISORY FORMATTING & CONTENT REQUIREMENTS
+All official public communications and operator-generated bulletins must strictly include the following structured elements:
+
+1. Heading: [URGENT ALASKA ROAD WEATHER ADVISORY] or [HIGHWAY CLOSURE NOTICE]
+2. Highway Corridor & Exact Milepost Range: (e.g., Seward Highway AK-1, MP 37.0 to MP 75.0 Turnagain Pass).
+3. Primary Hazard & Threat Summary: (e.g., Active blizzard, 45 mph wind gusts, 2 inches/hr snowfall rate, extreme avalanche danger).
+4. Level of Service & Current Road Status: (e.g., Closed, One Lane Alternating, Difficult Driving - Compact Snow/Ice).
+5. Chain Law & Vehicle Restrictions: (e.g., Level 2 Mandatory Commercial Chains in effect).
+6. Operational Response Underway: (e.g., AK DOT&PF Rotary blowers and tandem plow units actively clearing from Girdwood Depot).
+7. Estimated Duration / Next Update Time: (e.g., Expected reopening evaluated at 18:00 AKST following avalanche mitigation).
+8. Official Safety Recommendation: (e.g., Avoid non-essential travel; visit 511.alaska.gov or call 511).

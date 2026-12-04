@@ -4,6 +4,15 @@ A multi-agent Roman history and alternate-history discussion system built using 
 
 ---
 
+## 📸 Demonstration in Operation
+
+| Real Emperor Query (Search Grounding) | Fictional Emperor Query (RAG Retrieval) |
+| :---: | :---: |
+| ![Real Emperor Query via Google Search](./screen1.png) | ![Fictional Emperor Query via RAG](./screen2.png) |
+| *Coordinator routes real history query to `real_emperor_researcher` (Google Search)* | *Coordinator routes fictional history query to `fictional_emperor_researcher` (RAG)* |
+
+---
+
 ## 🏛️ Architecture Overview
 
 ```mermaid
