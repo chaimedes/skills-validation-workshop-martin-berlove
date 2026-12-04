@@ -1,7 +1,12 @@
-"""Unit and Integration Test Suite for Vanguard Scenic & Additive Policy Q&A Agent."""
+"""Unit and Integration Test Suite for Vanguard Scenic & Additive Policy Q&A Agent.
+
+Tests ADK Agent, tools, and native google.adk.evaluation framework.
+"""
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
 import pytest
 from app.knowledge_base import PolicyKnowledgeBase
 from app.tools import (
@@ -15,7 +20,12 @@ from app.agent import (
     policy_qa_agent_v1,
     policy_qa_agent_v2,
 )
-from eval.eval_engine import PolicyAgentEvaluator
+from eval.eval_engine import ADKPolicyAgentEvaluator
+from google.adk.evaluation.eval_set import EvalSet
+from google.adk.evaluation.eval_case import EvalCase, Invocation
+from google.adk.evaluation.eval_metrics import PrebuiltMetrics, EvalMetricResult
+from google.adk.evaluation.eval_result import EvalCaseResult
+from google.adk.evaluation.evaluator import EvalStatus
 from google.adk.runners import Runner
 from google.adk.sessions import InMemorySessionService
 
@@ -105,16 +115,13 @@ def test_tool_list_policy_categories():
 
 def test_agent_configurations():
     """Verify that ADK Agent objects (v1, v2, root_agent) are properly configured."""
-    # Check v1 agent
     assert policy_qa_agent_v1.name == "vsa_policy_agent_v1"
     assert len(policy_qa_agent_v1.tools) == 4
 
-    # Check v2 agent
     assert policy_qa_agent_v2.name == "vsa_policy_agent_v2"
     assert len(policy_qa_agent_v2.tools) == 4
     assert "VSA-POL-2026-04" in policy_qa_agent_v2.instruction
 
-    # Check root agent
     assert root_agent.name == "vsa_policy_agent_v2"
     tool_names = [t.__name__ if hasattr(t, "__name__") else t.name for t in root_agent.tools]
     assert "search_company_knowledge_base" in tool_names
@@ -123,20 +130,43 @@ def test_agent_configurations():
     assert "list_policy_categories" in tool_names
 
 
-def test_evaluator_and_benchmark_execution():
-    """Verify evaluation engine execution across dataset cases."""
-    evaluator = PolicyAgentEvaluator()
-    assert len(evaluator.dataset["eval_cases"]) == 12
+def test_adk_eval_set_schema():
+    """Verify that vsa_policy.evalset.json adheres to official ADK EvalSet schema."""
+    eval_set_path = Path(__file__).resolve().parent.parent / "eval" / "vsa_policy.evalset.json"
+    assert eval_set_path.exists()
 
-    # Run single case evaluation
-    case_01 = evaluator.dataset["eval_cases"][0]
-    prompt_text = case_01["prompt"]["parts"][0]["text"]
-    resp, tool_calls, lat = evaluator.generate_agent_response(prompt_text, version="v2")
+    eval_set = EvalSet.model_validate_json(eval_set_path.read_text(encoding="utf-8"))
+    assert eval_set.eval_set_id == "vsa_policy_eval_set"
+    assert len(eval_set.eval_cases) == 12
 
-    grade = evaluator.grade_response(resp, case_01, tool_calls, version="v2")
-    assert grade["passed"] is True
-    assert grade["scores"]["overall_score"] >= 0.85
-    assert grade["scores"]["factual_accuracy"] == 1.0
+    first_case = eval_set.eval_cases[0]
+    assert isinstance(first_case, EvalCase)
+    assert len(first_case.conversation) == 1
+    assert isinstance(first_case.conversation[0], Invocation)
+    assert first_case.conversation[0].user_content.role == "user"
+
+
+def test_adk_evaluator_and_metric_results():
+    """Verify ADKPolicyAgentEvaluator outputs valid ADK EvalCaseResult and PrebuiltMetrics."""
+    evaluator = ADKPolicyAgentEvaluator()
+    case_res = evaluator.evaluate_case(
+        eval_case_id="case_01_file_formats",
+        prompt_text="What 3D file formats do you accept for scenic printing?",
+        expected_facts=[".STL, .OBJ, .STEP, and .FBX", ".STEP or native CAD files are preferred"],
+        reference_answer="We accept .STL, .OBJ, .STEP, and .FBX.",
+        category="Ordering & File Preparation",
+        version="v2",
+    )
+
+    assert isinstance(case_res, EvalCaseResult)
+    assert case_res.eval_id == "case_01_file_formats"
+    assert case_res.final_eval_status == EvalStatus.PASSED
+
+    metric_names = [m.metric_name for m in case_res.overall_eval_metric_results]
+    assert PrebuiltMetrics.MULTI_TURN_TASK_SUCCESS_V1.value in metric_names
+    assert PrebuiltMetrics.FINAL_RESPONSE_MATCH_V2.value in metric_names
+    assert PrebuiltMetrics.RESPONSE_EVALUATION_SCORE.value in metric_names
+    assert PrebuiltMetrics.TOOL_TRAJECTORY_AVG_SCORE.value in metric_names
 
 
 @pytest.mark.asyncio

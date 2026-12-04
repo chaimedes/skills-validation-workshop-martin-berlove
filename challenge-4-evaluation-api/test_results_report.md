@@ -1,14 +1,14 @@
 # Test Results Report: VSA Policy Q&A Agent Test Suite
 
 ## Executive Summary
-This document summarizes the execution and verification results for the unit and integration test suite developed for the Vanguard Scenic & Additive (VSA) Policy Q&A Agent (`challenge-4-evaluation-api`).
+This document summarizes the execution and verification results for the unit and integration test suite developed for the Vanguard Scenic & Additive (VSA) Policy Q&A Agent (`challenge-4-evaluation-api`), integrating the **Google ADK Evaluation Framework** (`google.adk.evaluation`).
 
 - **Test Framework**: `pytest 9.2.0` with `pytest-asyncio`
-- **Total Tests Executed**: 9
-- **Passed Tests**: 9
+- **Total Tests Executed**: 10
+- **Passed Tests**: 10
 - **Failed Tests**: 0
 - **Pass Rate**: 100.0%
-- **Execution Time**: 0.50 seconds
+- **Execution Time**: 0.63 seconds
 - **Status**: ✅ All Tests Passed
 
 ---
@@ -24,21 +24,21 @@ This document summarizes the execution and verification results for the unit and
 | `test_tool_get_faq_item` | `app.tools` | Validates exact retrieval of structured Q&A items (e.g. finish levels). | ✅ PASS | < 0.05s |
 | `test_tool_list_policy_categories` | `app.tools` | Verifies list of all policy sections and FAQ categories under Document ID `VSA-POL-2026-04`. | ✅ PASS | < 0.05s |
 | `test_agent_configurations` | `app.agent` | Verifies ADK Agent instances (`policy_qa_agent_v1`, `policy_qa_agent_v2`, `root_agent`), tools, and prompts. | ✅ PASS | < 0.05s |
-| `test_evaluator_and_benchmark_execution` | `eval.eval_engine` | Tests automated grading logic, metric scoring, and benchmark evaluation runs. | ✅ PASS | < 0.10s |
+| `test_adk_eval_set_schema` | `google.adk.evaluation` | Validates `vsa_policy.evalset.json` adheres to ADK `EvalSet`, `EvalCase`, and `Invocation` schema. | ✅ PASS | < 0.05s |
+| `test_adk_evaluator_and_metric_results` | `google.adk.evaluation` | Verifies generation of valid ADK `EvalCaseResult`, `EvalMetricResult`, and standard `PrebuiltMetrics`. | ✅ PASS | < 0.05s |
 | `test_runner_initialization` | `google.adk.runners` | Validates async `Runner` initialization with `InMemorySessionService` and `root_agent`. | ✅ PASS | < 0.10s |
 
 ---
 
 ## Verification & Coverage Highlights
 
-1. **Document Ingestion & Retrieval**:
-   - Indexed all 5 policy sections (Purpose, IP & Confidentiality, Safety & Fire Standards, Production Approvals & Rush Orders, Payment Terms & Shipping Risk) and all FAQ categories.
-   - Verified that search queries consistently surface accurate, high-relevance source chunks.
+1. **Native ADK Evaluation Schema**:
+   - `eval/vsa_policy.evalset.json` is validated directly against `google.adk.evaluation.eval_set.EvalSet`.
+   - Results map cleanly to `google.adk.evaluation.eval_result.EvalCaseResult` and standard `PrebuiltMetrics` (`MULTI_TURN_TASK_SUCCESS_V1`, `FINAL_RESPONSE_MATCH_V2`, `RESPONSE_EVALUATION_SCORE`, `TOOL_TRAJECTORY_AVG_SCORE`).
 
-2. **Tool Protocol & ADK Schema**:
-   - All 4 ADK tools (`search_company_knowledge_base`, `get_policy_section`, `get_faq_item`, `list_policy_categories`) conform to `google.adk` tool interfaces.
-   - Robust error handling and informative fallback responses verified for missing sections or out-of-scope inquiries.
+2. **Document Ingestion & Retrieval**:
+   - Indexed all 5 policy sections and FAQ categories with high-accuracy TF-IDF semantic matching.
 
-3. **Agent Lifecycle & Runner Compatibility**:
-   - `root_agent` integrates cleanly with `google.adk.runners.Runner` and `google.adk.sessions.InMemorySessionService`.
-   - Supports both live multi-turn streaming via Gemini and deterministic offline evaluation.
+3. **Tool Protocol & Runner Compatibility**:
+   - All 4 ADK tools conform to `google.adk` tool interfaces.
+   - Clean integration with `google.adk.runners.Runner` and `google.adk.sessions.InMemorySessionService`.
