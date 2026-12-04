@@ -2,7 +2,7 @@ import vertexai
 from vertexai.preview import reasoning_engines
 from app.agent import root_agent
 
-PROJECT_ID = "qwiklabs-gcp-00-7ebdd20e5cf3"
+PROJECT_ID = os.environ.get("GOOGLE_CLOUD_PROJECT", "qwiklabs-gcp-01-89aacc4f6353")
 REGION = "us-central1"
 
 vertexai.init(project=PROJECT_ID, location=REGION)
